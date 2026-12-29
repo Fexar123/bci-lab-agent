@@ -74,7 +74,7 @@ Planted-bug eval (Claude Opus 5.5, effort high, 2 runs per scenario, 18 Nov 2026
 | flat_channel | 2/2 | dead_or_flat_channel | 14/14 | 4 | 4 | 0.11-0.12 |
 | label_leak | 2/2 | train_test_leakage | 14/14 | 4 | 4 | 0.12 |
 
-8/8 faults named, 0 false alarms, 60/60 numbers matched the log; $1.01 for the whole eval.
+6/6 faults named, 0 false alarms in 2 clean runs, 60/60 numbers matched the log; $1.01 for the whole eval.
 In the eog_mixed runs the agent also explained the consequence: eye signals could inflate the
 absolute accuracy, while the pipeline comparison is less affected because both see the same
 channels — and recommended rerunning on the 22 EEG channels before quoting numbers.
